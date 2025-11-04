@@ -73,3 +73,34 @@ p {
     font-size: 1.1rem;
     margin-bottom: 20px;
 }
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+footer nav a {
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+}
+main section {
+    margin-bottom: 50px; /* adjust as needed */
+}
+
+header, footer {
+    margin-bottom: 20px;
+}
